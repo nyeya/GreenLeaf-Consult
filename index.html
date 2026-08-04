@@ -4,23 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GreenLeaf Consulting provides expert environmental and sustainability consulting services, helping businesses reduce carbon emissions, manage waste, and achieve green certifications in Ghana and West Africa.">
     <title>GreenLeaf Consulting - Environmental & Sustainability Experts</title>
-    <link href="font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" />
     <link rel="stylesheet" href="assets/index.css">
 </head>
 
 <body>
-    <!-- Page loader -->
-    <div id="loader" class="page-loader" aria-hidden="false">
-        <div class="loader-inner">
-            <div class="spinner"></div>
-            <p class="loader-text">Loading...</p>
-        </div>
-    </div>
     <!-- NAVIGATION -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">🌿 GreenLeaf</a>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div>
+                    GreenLeaf
+                    <span class="logo-tag">Consulting</span>
+                </div>
+            </a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link active">Home</a></li>
                 <li><a href="about.html" class="nav-link">About</a></li>
@@ -28,71 +29,236 @@
                 <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
             </ul>
-            <i class="fa fa-bars hamburger" id="hamburger"></i>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary btn-sm">Get Free Audit</a>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
         </div>
     </nav>
 
     <!-- HOME PAGE -->
-    <div id="homePage">
+    <main id="homePage">
         <!-- Hero Section -->
         <section class="hero">
-            <h1>Building a Sustainable Future Together</h1>
-            <p>Expert environmental consulting services helping businesses reduce their carbon footprint and achieve
-                green certifications</p>
-            <a href="contact.html" class="btn btn-primary">Get Started Today</a>
-        </section>
-
-        <!-- Services Preview -->
-        <section class="section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Our Core Services</h2>
-                    <p>Comprehensive environmental solutions tailored to your business needs</p>
+            <div class="container hero-content">
+                <div class="hero-badge reveal">
+                    <span class="pulse-dot"></span>
+                    Leading Environmental & Sustainability Partner in West Africa
                 </div>
-                <div class="grid grid-3">
-                    <div class="card">
-                        <div class="card-icon">♻️</div>
-                        <h3>Waste Management</h3>
-                        <p>Comprehensive audits and strategies to minimize waste, improve recycling rates, and reduce
-                            disposal costs.</p>
-                        <a href="service.html" class="btn btn-secondary">Learn More</a>
+                <h1 class="reveal">Building a <span>Sustainable Future</span> for Modern Enterprises</h1>
+                <p class="reveal">
+                    We deliver data-driven environmental solutions, carbon footprint assessments, and green certification guidance tailored to scale your business sustainably.
+                </p>
+                <div class="hero-buttons reveal">
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <span>Schedule a Consultation</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="service.html" class="btn btn-outline-white btn-lg">
+                        <span>Explore Services</span>
+                    </a>
+                </div>
+
+                <!-- Stats Bar -->
+                <div class="hero-stats-bar reveal">
+                    <div class="hero-stat-item">
+                        <div class="hero-stat-num">3+</div>
+                        <div class="hero-stat-desc">Years of Excellence</div>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">🌍</div>
-                        <h3>Carbon Footprint</h3>
-                        <p>Detailed assessments of your organization's greenhouse gas emissions with actionable
-                            reduction plans.</p>
-                        <a href="#" class="btn btn-secondary" data-page="services">Learn More</a>
+                    <div class="hero-stat-item">
+                        <div class="hero-stat-num">50+</div>
+                        <div class="hero-stat-desc">Projects Delivered</div>
                     </div>
-                    <div class="card">
-                        <div class="card-icon">✓</div>
-                        <h3>Green Certification</h3>
-                        <p>Expert guidance through ISO 14001, LEED, and other environmental certification processes.</p>
-                        <a href="#" class="btn btn-secondary" data-page="services">Learn More</a>
+                    <div class="hero-stat-item">
+                        <div class="hero-stat-num">35+</div>
+                        <div class="hero-stat-desc">Corporate Clients</div>
+                    </div>
+                    <div class="hero-stat-item">
+                        <div class="hero-stat-num">100%</div>
+                        <div class="hero-stat-desc">Client Satisfaction</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Stats Section -->
-        <section class="stats">
+        <!-- Core Services Preview -->
+        <section class="section">
             <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">
+                        <i class="fa-solid fa-seedling"></i> What We Do
+                    </span>
+                    <h2>Our Core Sustainability Solutions</h2>
+                    <p>Comprehensive environmental strategies customized to minimize ecological impact and maximize operational efficiency.</p>
+                </div>
+                <div class="grid grid-3">
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+                        <h3>Waste Management</h3>
+                        <p>Comprehensive audit workflows to eliminate landfill waste, improve circular recycling efficiency, and lower disposal costs significantly.</p>
+                        <a href="service.html" class="card-footer-link">
+                            <span>Explore Solution</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-earth-africa"></i>
+                        </div>
+                        <h3>Carbon Footprint</h3>
+                        <p>End-to-end GHG Scope 1, 2, and 3 emissions inventory, decarbonization roadmaps, and verifiable sustainability reporting.</p>
+                        <a href="service.html" class="card-footer-link">
+                            <span>Explore Solution</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <h3>Green Certification</h3>
+                        <p>Turnkey audit preparation and compliance advisory for ISO 14001, LEED, and international ESG sustainability standards.</p>
+                        <a href="service.html" class="card-footer-link">
+                            <span>Explore Solution</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 3rem;" class="reveal">
+                    <a href="service.html" class="btn btn-secondary">
+                        <span>View All 6 Specialized Services</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section bg-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">
+                        <i class="fa-solid fa-shield-halved"></i> Why GreenLeaf
+                    </span>
+                    <h2>Why Forward-Thinking Businesses Choose Us</h2>
+                    <p>We blend technical precision with practical market acumen to deliver measurable financial and environmental returns.</p>
+                </div>
                 <div class="grid grid-4">
-                    <div>
-                        <div class="stat-number">3+</div>
-                        <div class="stat-label">Years Experience</div>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3>Measurable ROI</h3>
+                        <p>Every recommendation is backed by cost-benefit analysis designed to reduce overhead and boost operational margins.</p>
                     </div>
-                    <div>
-                        <div class="stat-number">50+</div>
-                        <div class="stat-label">Projects Completed</div>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3>Certified Auditors</h3>
+                        <p>Led by certified ISO 14001 lead auditors with extensive field experience across agriculture, manufacturing, and tech.</p>
                     </div>
-                    <div>
-                        <div class="stat-number">35+</div>
-                        <div class="stat-label">Happy Clients</div>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-handshake-angle"></i>
+                        </div>
+                        <h3>End-to-End Support</h3>
+                        <p>We stay with your team from initial baseline assessment through strategy implementation and post-audit verification.</p>
                     </div>
-                    <div>
-                        <div class="stat-number">100%</div>
-                        <div class="stat-label">Client Satisfaction</div>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3>Regional Compliance</h3>
+                        <p>Deep familiarity with EPA Ghana regulations, West African frameworks, and global ESG reporting criteria.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Showcase -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">
+                        <i class="fa-solid fa-folder-open"></i> Proven Impact
+                    </span>
+                    <h2>Featured Success Stories</h2>
+                    <p>Discover how we've helped Ghanaian and regional organizations achieve tangible environmental and financial milestones.</p>
+                </div>
+                <div class="grid grid-3">
+                    <div class="project-card reveal">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80" alt="Tamale Food Processors Facility" loading="lazy">
+                            <span class="project-category-tag">Waste Management</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Tamale Food Processors Ltd</h3>
+                            <p>Implemented a zero-waste sorting process and byproduct recycling system across manufacturing lines.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-arrow-trend-down"></i>
+                                <span>GH₵ 180,000 Annual Savings (45% Waste Cut)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card reveal">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80" alt="Savanna Tech Hub Solar Panels" loading="lazy">
+                            <span class="project-category-tag">Carbon Reduction</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Savanna Tech Hub</h3>
+                            <p>Conducted carbon auditing and integrated smart energy storage to slash grid reliance and emissions.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-cloud-arrow-down"></i>
+                                <span>250 Tons CO2 Reduced Annually (30% Drop)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card reveal">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80" alt="Modern City Hotels Architecture" loading="lazy">
+                            <span class="project-category-tag">Green Certification</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Modern City Hotels</h3>
+                            <p>Structured full environmental management documentation and staff training for ISO 14001 readiness.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-award"></i>
+                                <span>ISO 14001 Certified in 8 Months</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 3rem;" class="reveal">
+                    <a href="portfolio.html" class="btn btn-secondary">
+                        <span>View Full Portfolio & Case Studies</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="testimonial-section">
+            <div class="container">
+                <div class="testimonial-card-wrap reveal">
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                        "GreenLeaf completely transformed our approach to industrial waste management. Their practical recommendations helped us cut recurring costs while significantly reducing our environmental footprint. They are true partners in sustainability."
+                    </p>
+                    <div class="testimonial-author-box">
+                        <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80" alt="Amina Zakaria">
+                        <div class="testimonial-info">
+                            <h5>Amina Zakaria</h5>
+                            <p>Operations Director, Tamale Food Processors Ltd</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -100,53 +266,90 @@
 
         <!-- CTA Banner -->
         <section class="cta-banner">
-            <div class="container">
-                <h2>Ready to Make Your Business More Sustainable?</h2>
-                <p>Let's discuss how we can help you achieve your environmental goals</p>
-                <a href="#" class="btn btn-primary" data-page="contact">Contact Us Today</a>
+            <div class="container cta-banner-content reveal">
+                <h2>Ready to Make Your Operations Greener & More Efficient?</h2>
+                <p>Book a free 30-minute sustainability consultation with our lead environmental specialists today.</p>
+                <a href="contact.html" class="btn btn-accent btn-lg">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Schedule Your Free Consultation</span>
+                </a>
             </div>
         </section>
-    </div>
+    </main>
 
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div>
-                    <h4>🌿 GreenLeaf Consulting</h4>
-                    <p>Making sustainability accessible and achievable for businesses across Ghana and West Africa.</p>
-                    <p style="margin-top: 1rem;">Building a greener future, one business at a time.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div>
+                            GreenLeaf
+                            <span class="logo-tag">Consulting</span>
+                        </div>
+                    </a>
+                    <p>Empowering businesses across Ghana and West Africa to achieve sustainability compliance, reduce carbon footprint, and drive circular economy solutions.</p>
+                    <div class="footer-socials">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
                 </div>
                 <div>
                     <h4>Quick Links</h4>
-                    <p><a href="index.html">Home</a></p>
-                    <p><a href="about.html">About Us</a></p>
-                    <p><a href="service.html">Services</a></p>
-                    <p><a href="portfolio.html">Portfolio</a></p>
-                    <p><a href="contact.html">Contact</a></p>
+                    <div class="footer-links">
+                        <a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a>
+                        <a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Services</a>
+                        <a href="portfolio.html"><i class="fa-solid fa-chevron-right"></i> Portfolio</a>
+                        <a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a>
+                    </div>
                 </div>
                 <div>
                     <h4>Our Services</h4>
-                    <p>Waste Management Audits</p>
-                    <p>Carbon Footprint Assessment</p>
-                    <p>Green Certifications</p>
-                    <p>Energy Efficiency</p>
-                    <p>Sustainability Reporting</p>
+                    <div class="footer-links">
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Waste Management Audits</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Carbon Footprint Assessment</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Green Certifications (ISO 14001)</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Energy Efficiency Programs</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> ESG & Sustainability Reporting</a>
+                    </div>
                 </div>
                 <div>
-                    <h4>Contact Info</h4>
-                    <p>P.O. Box TL 1234, Tamale</p>
-                    <p>Tamale, Ghana</p>
-                    <p>Phone: +233 55 399 4848</p>
-                    <p>Email: muhammadkamaldeen92@gmail.com</p>
+                    <h4>Contact Information</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>P.O. Box TL 1234, Tamale, Northern Region, Ghana</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+233 55 399 4848</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>muhammadkamaldeen92@gmail.com</span>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved. | Privacy Policy | Terms of Service
-                </p>
+                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="contact.html">Terms of Service</a>
+                    <a href="contact.html">Environmental Policy</a>
+                </div>
             </div>
         </div>
     </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
     <script src="assets/index.js"></script>
 </body>
 
