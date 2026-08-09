@@ -4,15 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore GreenLeaf Consulting's comprehensive environmental solutions: Waste management audits, carbon footprint accounting, ISO 14001 certification, energy efficiency, and corporate sustainability reporting.">
+    <title>Services - GreenLeaf Consulting</title>
     <link rel="stylesheet" href="assets/index.css">
-    <title>Services</title>
 </head>
 
 <body>
     <!-- NAVIGATION -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">🌿 GreenLeaf</a>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div>
+                    GreenLeaf
+                    <span class="logo-tag">Consulting</span>
+                </div>
+            </a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="about.html" class="nav-link">About</a></li>
@@ -20,163 +29,342 @@
                 <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
             </ul>
-            <i class="fa fa-bars hamburger" id="hamburger"></i>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary btn-sm">Get Free Audit</a>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
         </div>
     </nav>
-    <!-- SERVICES PAGE -->
-    <div id="servicesPage">
-        <div class="page-header">
-            <h1>Our Services</h1>
-            <p>Comprehensive environmental solutions designed to meet your unique business challenges</p>
-        </div>
 
+    <!-- SERVICES PAGE -->
+    <main id="servicesPage">
+        <!-- Page Header -->
+        <header class="page-header">
+            <div class="page-header-content">
+                <div class="breadcrumbs">
+                    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                    <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+                    <span>Our Services</span>
+                </div>
+                <h1>Comprehensive Environmental Advisory</h1>
+                <p>Tailored sustainability strategies engineered to cut operational costs, satisfy regulatory compliance, and build corporate resilience.</p>
+            </div>
+        </header>
+
+        <!-- Services Grid -->
         <section class="section">
             <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">
+                        <i class="fa-solid fa-gears"></i> Core Capabilities
+                    </span>
+                    <h2>End-to-End Environmental Solutions</h2>
+                    <p>Designed for manufacturing, agribusiness, hospitality, commercial real estate, and financial institutions.</p>
+                </div>
                 <div class="grid grid-3">
-                    <div class="service-card">
-                        <div class="card-icon">♻️</div>
+                    <!-- Service 1 -->
+                    <div class="service-card reveal">
+                        <span class="service-badge">Circular Economy</span>
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
                         <h3>Waste Management Audits</h3>
-                        <p>Complete assessment of your waste streams with actionable recommendations to reduce, reuse,
-                            and recycle more effectively. Save money while helping the planet.</p>
-                        <ul style="color: var(--gray); margin-top: 1rem; padding-left: 1.5rem;">
-                            <li>Waste stream analysis</li>
-                            <li>Cost-benefit analysis</li>
-                            <li>Implementation support</li>
+                        <p>Complete lifecycle diagnostic of solid and industrial waste streams with actionable roadmaps to minimize disposal fees and monetize recyclables.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Comprehensive waste stream characterization</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Landfill diversion & composting strategies</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Regulatory EPA Ghana compliance verification</li>
                         </ul>
+                        <div style="margin-top: auto; padding-top: 1.5rem;">
+                            <a href="contact.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                                <span>Request Waste Audit</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="service-card">
-                        <div class="card-icon">🌍</div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card reveal">
+                        <span class="service-badge">Climate Strategy</span>
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-earth-africa"></i>
+                        </div>
                         <h3>Carbon Footprint Assessment</h3>
-                        <p>Comprehensive GHG inventory following international standards. Identify your biggest emission
-                            sources and get a clear roadmap to net-zero.</p>
-                        <ul style="color: var(--gray); margin-top: 1rem; padding-left: 1.5rem;">
-                            <li>Scope 1, 2, & 3 emissions</li>
-                            <li>Reduction strategies</li>
-                            <li>Progress tracking</li>
+                        <p>Accurate corporate greenhouse gas (GHG) accounting following the international GHG Protocol across Scope 1, 2, and 3 value chain emissions.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Baseline emissions inventory & modeling</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Decarbonization pathway & science-based targets</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Annual carbon progress tracking reports</li>
                         </ul>
+                        <div style="margin-top: auto; padding-top: 1.5rem;">
+                            <a href="contact.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                                <span>Calculate Carbon Baseline</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="service-card">
-                        <div class="card-icon">✓</div>
-                        <h3>Green Certifications</h3>
-                        <p>Navigate the complex world of environmental certifications with expert guidance. We'll help
-                            you achieve ISO 14001, LEED, or other relevant standards.</p>
-                        <ul style="color: var(--gray); margin-top: 1rem; padding-left: 1.5rem;">
-                            <li>Gap analysis</li>
-                            <li>Documentation support</li>
-                            <li>Audit preparation</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="card-icon">⚡</div>
-                        <h3>Energy Efficiency</h3>
-                        <p>Reduce energy consumption and costs through detailed audits and optimization strategies. Make
-                            your operations leaner and greener.</p>
-                        <ul style="color: var(--gray); margin-top: 1rem; padding-left: 1.5rem;">
-                            <li>Energy audits</li>
-                            <li>Efficiency upgrades</li>
-                            <li>ROI projections</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="card-icon">📊</div>
-                        <h3>Sustainability Reporting</h3>
-                        <p>Create compelling sustainability reports that showcase your environmental achievements to
-                            stakeholders, investors, and customers.</p>
-                        <ul style="color: var(--gray); margin-top: 1rem; padding-left: 1.5rem;">
-                            <li>GRI standards alignment</li>
-                            <li>Data collection systems</li>
-                            <li>Report design</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <div class="card-icon">🎓</div>
-                        <h3>Training & Workshops</h3>
-                        <p>Empower your team with knowledge through customized training programs on environmental best
-                            practices and sustainability principles.</p>
-                        <ul style="color: var(--gray); margin-top: 1rem; padding-left: 1.5rem;">
-                            <li>Staff workshops</li>
-                            <li>Leadership training</li>
-                            <li>Ongoing support</li>
-                        </ul>
-                    </div>
-                </div>
 
-                <div class="section-header" style="margin-top: 5rem;">
-                    <h2>Our Process</h2>
-                    <p>A proven methodology that delivers results</p>
-                </div>
-                <div class="process">
-                    <div class="process-step">
-                        <div class="process-number">1</div>
-                        <h4>Discovery</h4>
-                        <p>We learn about your business, goals, and current environmental practices</p>
+                    <!-- Service 3 -->
+                    <div class="service-card reveal">
+                        <span class="service-badge">Accreditation</span>
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <h3>Green Certifications (ISO 14001)</h3>
+                        <p>Full advisory and turnkey preparation for ISO 14001 Environmental Management Systems (EMS), LEED green building rating, and EDGE certification.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Gap analysis & readiness diagnostic</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Standard Operating Procedures & policy drafting</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Pre-audit simulation and registrar liaison</li>
+                        </ul>
+                        <div style="margin-top: auto; padding-top: 1.5rem;">
+                            <a href="contact.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                                <span>Prepare For Certification</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="process-step">
-                        <div class="process-number">2</div>
-                        <h4>Analysis</h4>
-                        <p>Comprehensive assessment of your operations and environmental impact</p>
+
+                    <!-- Service 4 -->
+                    <div class="service-card reveal">
+                        <span class="service-badge">Resource Optimization</span>
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3>Energy Efficiency Optimization</h3>
+                        <p>Detailed industrial and facility energy audits identifying power losses, HVAC inefficiencies, and opportunities for distributed solar integration.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Thermal imaging & power load profile logging</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Equipment retrofit feasibility with payback models</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Solar PV & battery storage integration sizing</li>
+                        </ul>
+                        <div style="margin-top: auto; padding-top: 1.5rem;">
+                            <a href="contact.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                                <span>Schedule Energy Audit</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="process-step">
-                        <div class="process-number">3</div>
-                        <h4>Strategy</h4>
-                        <p>Custom action plan with clear priorities and measurable targets</p>
+
+                    <!-- Service 5 -->
+                    <div class="service-card reveal">
+                        <span class="service-badge">Corporate ESG</span>
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-chart-column"></i>
+                        </div>
+                        <h3>ESG & Sustainability Reporting</h3>
+                        <p>High-caliber corporate sustainability reports aligned with GRI (Global Reporting Initiative), ISSB, and UN Sustainable Development Goals (SDGs).</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Materiality matrix & stakeholder engagement</li>
+                            <li><i class="fa-solid fa-circle-check"></i> ESG data aggregation and KPI dashboards</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Publication-ready stakeholder report design</li>
+                        </ul>
+                        <div style="margin-top: auto; padding-top: 1.5rem;">
+                            <a href="contact.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                                <span>Inquire ESG Reporting</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="process-step">
-                        <div class="process-number">4</div>
-                        <h4>Implementation</h4>
-                        <p>Hands-on support to execute your sustainability initiatives successfully</p>
+
+                    <!-- Service 6 -->
+                    <div class="service-card reveal">
+                        <span class="service-badge">Capacity Building</span>
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3>Corporate Training & Workshops</h3>
+                        <p>Engaging workshops tailored for executive teams, safety officers, and shop-floor staff to embed sustainable operational culture and compliance.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Executive sustainability masterclasses</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Hazardous materials & waste handling training</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Certified internal environmental auditor courses</li>
+                        </ul>
+                        <div style="margin-top: auto; padding-top: 1.5rem;">
+                            <a href="contact.html" class="btn btn-secondary btn-sm" style="width: 100%;">
+                                <span>Book Workshop</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="cta-banner">
+        <!-- Our 4-Stage Process -->
+        <section class="section bg-light">
             <div class="container">
-                <h2>Need a Custom Solution?</h2>
-                <p>Every business is unique. Let's discuss your specific environmental challenges</p>
-                <a href="contact.html" class="btn btn-primary">Schedule a Consultation</a>
+                <div class="section-header reveal">
+                    <span class="section-badge">
+                        <i class="fa-solid fa-timeline"></i> Proven Framework
+                    </span>
+                    <h2>Our 4-Stage Advisory Process</h2>
+                    <p>A structured, scientific methodology that ensures maximum ROI, zero disruption, and lasting sustainability results.</p>
+                </div>
+                <div class="process-timeline">
+                    <div class="process-card reveal">
+                        <div class="process-num-badge">1</div>
+                        <h4>Discovery & Baseline</h4>
+                        <p>Initial site inspection, historical utility data review, and mapping of operational compliance requirements.</p>
+                    </div>
+                    <div class="process-card reveal">
+                        <div class="process-num-badge">2</div>
+                        <h4>Quantitative Analysis</h4>
+                        <p>Rigorous carbon footprint modeling, waste stream categorization, and cost-benefit feasibility projections.</p>
+                    </div>
+                    <div class="process-card reveal">
+                        <div class="process-num-badge">3</div>
+                        <h4>Custom Strategy</h4>
+                        <p>Development of actionable, prioritized implementation roadmaps with milestone deliverables and KPIs.</p>
+                    </div>
+                    <div class="process-card reveal">
+                        <div class="process-num-badge">4</div>
+                        <h4>Execution & Verification</h4>
+                        <p>Hands-on implementation support, staff training, official audit preparation, and post-project verification.</p>
+                    </div>
+                </div>
             </div>
         </section>
-    </div>
+
+        <!-- Sustainability FAQ Accordion -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">
+                        <i class="fa-solid fa-circle-question"></i> Common Questions
+                    </span>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Have questions about our consulting process, turnaround times, or certifications? Find quick answers below.</p>
+                </div>
+                <div class="faq-wrap reveal">
+                    <div class="faq-item active">
+                        <button class="faq-header" type="button">
+                            <span>How long does a typical waste or carbon assessment take?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-body">
+                            A standard diagnostic audit takes between 2 to 4 weeks depending on the size and complexity of your facilities. This includes 2-3 days of on-site data gathering followed by quantitative analysis and a comprehensive final report with recommendations.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-header" type="button">
+                            <span>What is required to achieve ISO 14001 certification in Ghana?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-body">
+                            ISO 14001 requires establishing an Environmental Management System (EMS), establishing environmental policies, conducting risk assessments, setting measurable objectives, and demonstrating regulatory compliance. We guide you through document preparation, internal audits, and external registrar audits.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-header" type="button">
+                            <span>Can sustainability consulting really save my company money?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-body">
+                            Yes. In fact, 90% of our clients see positive financial returns within 6 to 12 months. Waste reduction directly cuts hauling fees, energy efficiency measures lower power utility bills, and green credentials open doors to international tenders and preferential green financing.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-header" type="button">
+                            <span>Do you provide ongoing support after delivering the final audit report?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-body">
+                            Absolutely. Unlike typical consultants who simply hand over a PDF, GreenLeaf offers ongoing retainer support, quarterly KPI tracking, staff coaching, and annual re-certification audits to guarantee continuous improvement.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner">
+            <div class="container cta-banner-content reveal">
+                <h2>Need a Tailored Advisory Solution?</h2>
+                <p>Contact our environmental team to discuss your operational challenges and receive a customized service proposal.</p>
+                <a href="contact.html" class="btn btn-accent btn-lg">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Book a Discovery Call</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div>
-                    <h4>🌿 GreenLeaf Consulting</h4>
-                    <p>Making sustainability accessible and achievable for businesses across Ghana and West Africa.</p>
-                    <p style="margin-top: 1rem;">Building a greener future, one business at a time.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div>
+                            GreenLeaf
+                            <span class="logo-tag">Consulting</span>
+                        </div>
+                    </a>
+                    <p>Empowering businesses across Ghana and West Africa to achieve sustainability compliance, reduce carbon footprint, and drive circular economy solutions.</p>
+                    <div class="footer-socials">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
                 </div>
                 <div>
                     <h4>Quick Links</h4>
-                    <p><a href="index.html">Home</a></p>
-                    <p><a href="about.html">About Us</a></p>
-                    <p><a href="service.html">Services</a></p>
-                    <p><a href="portfolio.html">Portfolio</a></p>
-                    <p><a href="contact.html">Contact</a></p>
+                    <div class="footer-links">
+                        <a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a>
+                        <a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Services</a>
+                        <a href="portfolio.html"><i class="fa-solid fa-chevron-right"></i> Portfolio</a>
+                        <a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a>
+                    </div>
                 </div>
                 <div>
                     <h4>Our Services</h4>
-                    <p>Waste Management Audits</p>
-                    <p>Carbon Footprint Assessment</p>
-                    <p>Green Certifications</p>
-                    <p>Energy Efficiency</p>
-                    <p>Sustainability Reporting</p>
+                    <div class="footer-links">
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Waste Management Audits</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Carbon Footprint Assessment</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Green Certifications (ISO 14001)</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Energy Efficiency Programs</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> ESG & Sustainability Reporting</a>
+                    </div>
                 </div>
                 <div>
-                    <h4>Contact Info</h4>
-                    <p>P.O. Box TL 1234, Tamale</p>
-                    <p>Tamale, Ghana</p>
-                    <p>Phone: +233 55 399 4848</p>
-                    <p>Email: muhammadkamaldeen92@gmail.com</p>
+                    <h4>Contact Information</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>P.O. Box TL 1234, Tamale, Northern Region, Ghana</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+233 55 399 4848</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>muhammadkamaldeen92@gmail.com</span>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved. | Privacy Policy | Terms of Service
-                </p>
+                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="contact.html">Terms of Service</a>
+                    <a href="contact.html">Environmental Policy</a>
+                </div>
             </div>
         </div>
     </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
     <script src="assets/index.js"></script>
 </body>
 
