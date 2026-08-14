@@ -4,15 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore GreenLeaf Consulting's portfolio of successful environmental and sustainability consulting projects across Ghana and West Africa with verified ROI and CO2 reduction metrics.">
+    <title>Portfolio & Case Studies - GreenLeaf Consulting</title>
     <link rel="stylesheet" href="assets/index.css">
-    <title>Portfolio</title>
 </head>
 
 <body>
     <!-- NAVIGATION -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">🌿 GreenLeaf</a>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div>
+                    GreenLeaf
+                    <span class="logo-tag">Consulting</span>
+                </div>
+            </a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="about.html" class="nav-link">About</a></li>
@@ -20,146 +29,252 @@
                 <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
             </ul>
-            <i class="fa fa-bars hamburger" id="hamburger"></i>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary btn-sm">Get Free Audit</a>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
         </div>
     </nav>
-    <!-- PORTFOLIO PAGE -->
-    <div id="portfolioPage">
-        <div class="page-header">
-            <h1>Our Projects</h1>
-            <p>Real results for real businesses - see how we've helped organizations achieve their sustainability goals
-            </p>
-        </div>
 
+    <!-- PORTFOLIO PAGE -->
+    <main id="portfolioPage">
+        <!-- Page Header -->
+        <header class="page-header">
+            <div class="page-header-content">
+                <div class="breadcrumbs">
+                    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                    <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+                    <span>Portfolio</span>
+                </div>
+                <h1>Demonstrated Sustainability Impact</h1>
+                <p>Real results for real businesses: Explore case studies showcasing how we deliver quantifiable ecological and financial value.</p>
+            </div>
+        </header>
+
+        <!-- Projects Grid Section -->
         <section class="section">
             <div class="container">
-                <div class="grid grid-3">
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80')"></div>
+                <!-- Filter Tabs -->
+                <div class="portfolio-filters reveal">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="waste">Waste Management</button>
+                    <button class="filter-btn" data-filter="carbon">Carbon Reduction</button>
+                    <button class="filter-btn" data-filter="cert">Certifications</button>
+                    <button class="filter-btn" data-filter="energy">Energy Efficiency</button>
+                    <button class="filter-btn" data-filter="reporting">ESG & Training</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="grid grid-3" id="projectsContainer">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal" data-category="waste">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80" alt="Tamale Food Processors Ltd Facility" loading="lazy">
+                            <span class="project-category-tag">Waste Management</span>
+                        </div>
                         <div class="project-content">
-                            <span class="project-tag">Waste Management</span>
                             <h3>Tamale Food Processors Ltd</h3>
-                            <p>Reduced waste disposal costs by 45% through comprehensive waste audit and recycling
-                                program implementation.</p>
-                            <p style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Result: GH₵ 180,000
-                                annual savings</p>
+                            <p>Conducted a deep waste stream characterization across three agro-processing plants, introducing organic composting lines and high-density plastic recycling.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-arrow-trend-down"></i>
+                                <span>GH₵ 180,000 Annual Savings (45% Waste Reduction)</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80')"></div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal" data-category="carbon">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80" alt="Savanna Tech Hub Solar Installation" loading="lazy">
+                            <span class="project-category-tag">Carbon Reduction</span>
+                        </div>
                         <div class="project-content">
-                            <span class="project-tag">Carbon Reduction</span>
                             <h3>Savanna Tech Hub</h3>
-                            <p>Achieved 30% reduction in carbon emissions through energy efficiency upgrades and
-                                renewable energy adoption.</p>
-                            <p style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Result: 250 tons CO2
-                                reduced annually</p>
+                            <p>Developed an organizational Scope 1 & 2 carbon accounting baseline and oversaw integration of rooftop solar PV and smart building automation.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-cloud-arrow-down"></i>
+                                <span>250 Tons CO2 Cut Annually (30% Footprint Drop)</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80')"></div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card reveal" data-category="cert">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80" alt="Modern City Hotels ISO 14001" loading="lazy">
+                            <span class="project-category-tag">Green Certification</span>
+                        </div>
                         <div class="project-content">
-                            <span class="project-tag">Certification</span>
                             <h3>Modern City Hotels</h3>
-                            <p>Successfully guided through ISO 14001 certification process, enhancing brand reputation
-                                and attracting eco-conscious guests.</p>
-                            <p style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Result: ISO 14001
-                                certified in 8 months</p>
+                            <p>Structured full Environmental Management System (EMS) documentation and trained 120 staff members, securing certification on first audit attempt.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-award"></i>
+                                <span>ISO 14001 Certified in 8 Months</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1498084393753-b411b2d26b34?auto=format&fit=crop&q=80')"></div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card reveal" data-category="energy">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1498084393753-b411b2d26b34?auto=format&fit=crop&q=80" alt="Northern Textiles Industrial Facility" loading="lazy">
+                            <span class="project-category-tag">Energy Efficiency</span>
+                        </div>
                         <div class="project-content">
-                            <span class="project-tag">Energy Efficiency</span>
                             <h3>Northern Textiles Ltd</h3>
-                            <p>Implemented energy management system reducing electricity consumption by 35% across three
-                                manufacturing facilities.</p>
-                            <p style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Result: GH₵ 420,000
-                                annual savings</p>
+                            <p>Conducted investment-grade thermal and electrical audits across manufacturing mills, retrofitting motors and installing power factor correction systems.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>GH₵ 420,000 Annual Savings (35% Power Cut)</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80')"></div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card reveal" data-category="reporting">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80" alt="Mole Logistics ESG Reporting" loading="lazy">
+                            <span class="project-category-tag">ESG Reporting</span>
+                        </div>
                         <div class="project-content">
-                            <span class="project-tag">Sustainability Report</span>
                             <h3>Mole Logistics</h3>
-                            <p>Developed comprehensive sustainability report aligned with GRI standards, improving
-                                investor relations and stakeholder trust.</p>
-                            <p style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Result: 85%
-                                stakeholder satisfaction score</p>
+                            <p>Compiled a comprehensive GRI-aligned corporate sustainability report, enabling the logistics company to attract international institutional capital.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-chart-pie"></i>
+                                <span>85% Stakeholder ESG Rating Score</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="project-card">
-                        <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80')"></div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card reveal" data-category="reporting">
+                        <div class="project-image-wrap">
+                            <img class="project-image" src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80" alt="Savanna Bank Corporate Training" loading="lazy">
+                            <span class="project-category-tag">Corporate Training</span>
+                        </div>
                         <div class="project-content">
-                            <span class="project-tag">Training Program</span>
                             <h3>Savanna Bank</h3>
-                            <p>Delivered sustainability training to 200+ employees, creating a culture of environmental
-                                responsibility across the organization.</p>
-                            <p style="margin-top: 1rem; color: var(--primary); font-weight: 600;">Result: 95% employee
-                                engagement rate</p>
+                            <p>Designed and delivered a multi-tiered sustainability governance curriculum for executive board members, risk officers, and branch managers.</p>
+                            <div class="project-impact-box">
+                                <i class="fa-solid fa-users-viewfinder"></i>
+                                <span>200+ Personnel Certified with 95% Engagement</span>
+                            </div>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="testimonial">
-                    <p class="testimonial-quote">"GreenLeaf transformed our approach to waste management. Their
-                        practical solutions helped us cut costs while significantly reducing our environmental impact.
-                        The team was professional, knowledgeable, and always available to support us."</p>
-                    <p class="testimonial-author">- Amina Zakaria, Operations Manager, Tamale Food Processors Ltd</p>
+        <!-- Testimonial Section -->
+        <section class="testimonial-section">
+            <div class="container">
+                <div class="testimonial-card-wrap reveal">
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                        "The level of thoroughness and domain knowledge demonstrated by GreenLeaf in our energy optimization audit was outstanding. Their team identified savings opportunities our internal engineering crew had missed for years."
+                    </p>
+                    <div class="testimonial-author-box">
+                        <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80" alt="Kwame Owusu">
+                        <div class="testimonial-info">
+                            <h5>Kwame Owusu</h5>
+                            <p>Plant Director, Northern Textiles Ltd</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- CTA Banner -->
         <section class="cta-banner">
-            <div class="container">
-                <h2>Ready to Create Your Success Story?</h2>
-                <p>Join the growing list of businesses making a positive environmental impact</p>
-                <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+            <div class="container cta-banner-content reveal">
+                <h2>Ready to Create Your Company's Sustainability Success Story?</h2>
+                <p>Join over 35 progressive organizations that have optimized resources and improved profitability with GreenLeaf.</p>
+                <a href="contact.html" class="btn btn-accent btn-lg">
+                    <i class="fa-solid fa-rocket"></i>
+                    <span>Start Your Project Today</span>
+                </a>
             </div>
         </section>
-    </div>
+    </main>
+
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div>
-                    <h4>🌿 GreenLeaf Consulting</h4>
-                    <p>Making sustainability accessible and achievable for businesses across Ghana and West Africa.</p>
-                    <p style="margin-top: 1rem;">Building a greener future, one business at a time.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div>
+                            GreenLeaf
+                            <span class="logo-tag">Consulting</span>
+                        </div>
+                    </a>
+                    <p>Empowering businesses across Ghana and West Africa to achieve sustainability compliance, reduce carbon footprint, and drive circular economy solutions.</p>
+                    <div class="footer-socials">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
                 </div>
                 <div>
                     <h4>Quick Links</h4>
-                    <p><a href="index.html">Home</a></p>
-                    <p><a href="about.html">About Us</a></p>
-                    <p><a href="service.html">Services</a></p>
-                    <p><a href="portfolio.html">Portfolio</a></p>
-                    <p><a href="contact.html">Contact</a></p>
+                    <div class="footer-links">
+                        <a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a>
+                        <a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Services</a>
+                        <a href="portfolio.html"><i class="fa-solid fa-chevron-right"></i> Portfolio</a>
+                        <a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a>
+                    </div>
                 </div>
                 <div>
                     <h4>Our Services</h4>
-                    <p>Waste Management Audits</p>
-                    <p>Carbon Footprint Assessment</p>
-                    <p>Green Certifications</p>
-                    <p>Energy Efficiency</p>
-                    <p>Sustainability Reporting</p>
+                    <div class="footer-links">
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Waste Management Audits</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Carbon Footprint Assessment</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Green Certifications (ISO 14001)</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Energy Efficiency Programs</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> ESG & Sustainability Reporting</a>
+                    </div>
                 </div>
                 <div>
-                    <h4>Contact Info</h4>
-                    <p>P.O. Box TL 1234, Tamale</p>
-                    <p>Tamale, Ghana</p>
-                    <p>Phone: +233 55 399 4848</p>
-                    <p>Email: muhammadkamaldeen92@gmail.com</p>
+                    <h4>Contact Information</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>P.O. Box TL 1234, Tamale, Northern Region, Ghana</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+233 55 399 4848</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>muhammadkamaldeen92@gmail.com</span>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved. | Privacy Policy | Terms of Service
-                </p>
+                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="contact.html">Terms of Service</a>
+                    <a href="contact.html">Environmental Policy</a>
+                </div>
             </div>
         </div>
     </footer>
-    <script src="assets/index.js"></script>
 
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/index.js"></script>
 </body>
 
 </html>

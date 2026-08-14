@@ -4,15 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact GreenLeaf Consulting in Tamale, Ghana. Reach out to our environmental specialists for waste audits, carbon assessments, and ISO 14001 sustainability advisory.">
+    <title>Contact Us - GreenLeaf Consulting</title>
     <link rel="stylesheet" href="assets/index.css">
-    <title>Contact Us</title>
 </head>
 
 <body>
     <!-- NAVIGATION -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">🌿 GreenLeaf</a>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div>
+                    GreenLeaf
+                    <span class="logo-tag">Consulting</span>
+                </div>
+            </a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="about.html" class="nav-link">About</a></li>
@@ -20,72 +29,148 @@
                 <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
                 <li><a href="contact.html" class="nav-link active">Contact</a></li>
             </ul>
-            <i class="fa fa-bars hamburger" id="hamburger"></i>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-primary btn-sm">Get Free Audit</a>
+                <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
         </div>
     </nav>
-    <!-- CONTACT PAGE -->
-    <div id="contactPage">
-        <div class="page-header">
-            <h1>Get In Touch</h1>
-            <p>Let's discuss how we can help your business become more sustainable</p>
-        </div>
 
+    <!-- CONTACT PAGE -->
+    <main id="contactPage">
+        <!-- Page Header -->
+        <header class="page-header">
+            <div class="page-header-content">
+                <div class="breadcrumbs">
+                    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                    <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+                    <span>Contact Us</span>
+                </div>
+                <h1>Start Your Sustainability Journey</h1>
+                <p>Have questions or ready to request a formal environmental audit proposal? Our specialist team is here to assist you.</p>
+            </div>
+        </header>
+
+        <!-- Main Contact Section -->
         <section class="section">
             <div class="container">
-                <div class="contact-content">
-                    <div>
-                        <h2 style="margin-bottom: 2rem;">Send Us a Message</h2>
+                <div class="contact-layout">
+                    <!-- Left: Interactive Form -->
+                    <div class="contact-form-card reveal">
+                        <h2>Send Us a Message</h2>
+                        <p>Fill out the form below and one of our senior consultants will respond within 24 business hours.</p>
+
                         <form id="contactForm">
                             <div class="form-group">
-                                <label for="name">Full Name *</label>
-                                <input type="text" id="name" name="name" required>
+                                <label for="name">Full Name <span style="color: #ef4444;">*</span></label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="e.g. Kwame Mensah" required>
                             </div>
+
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <div class="form-group">
+                                    <label for="email">Email Address <span style="color: #ef4444;">*</span></label>
+                                    <input type="email" id="email" name="email" class="form-control" placeholder="kwame@company.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="+233 ...">
+                                </div>
+                            </div>
+
                             <div class="form-group">
-                                <label for="email">Email Address *</label>
-                                <input type="email" id="email" name="email" required>
+                                <label for="company">Organization / Company Name</label>
+                                <input type="text" id="company" name="company" class="form-control" placeholder="e.g. Modern Processing Ltd">
                             </div>
-                            <div class="form-group">
-                                <label for="company">Company Name</label>
-                                <input type="text" id="company" name="company">
-                            </div>
+
                             <div class="form-group">
                                 <label for="service">Service Interested In</label>
-                                <input type="text" id="service" name="service"
-                                    placeholder="e.g., Carbon Footprint Assessment">
+                                <select id="service" name="service" class="form-control">
+                                    <option value="" disabled selected>Select a specialized solution</option>
+                                    <option value="waste">Waste Management Audit</option>
+                                    <option value="carbon">Carbon Footprint Assessment (Scope 1, 2, 3)</option>
+                                    <option value="certification">Green Certification (ISO 14001 / LEED)</option>
+                                    <option value="energy">Industrial Energy Efficiency Audit</option>
+                                    <option value="esg">ESG & Sustainability Reporting</option>
+                                    <option value="training">Corporate Workshop & Training</option>
+                                    <option value="other">General Advisory Inquiry</option>
+                                </select>
                             </div>
+
                             <div class="form-group">
-                                <label for="message">Your Message *</label>
-                                <textarea id="message" name="message" required></textarea>
+                                <label for="message">Project Description & Requirements <span style="color: #ef4444;">*</span></label>
+                                <textarea id="message" name="message" class="form-control" placeholder="Tell us about your facility, current challenges, or certification goals..." required></textarea>
                             </div>
-                            <button type="submit" class="btn btn-primary">Send Message</button>
+
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Send Consultation Request</span>
+                            </button>
                         </form>
                     </div>
-                    <div>
-                        <div class="contact-info">
-                            <div class="contact-item">
-                                <h4>📍 Office Location</h4>
-                                <p>P.O. Box TL 1234<br>Tamale, Northern Region<br>Ghana</p>
+
+                    <!-- Right: Contact Information & Office Details -->
+                    <div class="contact-info-panel reveal">
+                        <!-- Direct Contact Card -->
+                        <div class="info-card">
+                            <h3><i class="fa-solid fa-headset"></i> Direct Office Channels</h3>
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h5>Headquarters Location</h5>
+                                        <p>P.O. Box TL 1234, Tamale<br>Northern Region, Ghana</p>
+                                    </div>
+                                </div>
+
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <i class="fa-solid fa-phone"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h5>Telephone Support</h5>
+                                        <p><a href="tel:+233553994848">+233 55 399 4848</a></p>
+                                    </div>
+                                </div>
+
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <i class="fa-solid fa-envelope"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h5>Official Email</h5>
+                                        <p><a href="mailto:muhammadkamaldeen92@gmail.com">muhammadkamaldeen92@gmail.com</a></p>
+                                    </div>
+                                </div>
+
+                                <div class="info-item">
+                                    <div class="info-icon">
+                                        <i class="fa-solid fa-clock"></i>
+                                    </div>
+                                    <div class="info-details">
+                                        <h5>Business Hours (GMT)</h5>
+                                        <p>Monday – Friday: 8:00 AM – 5:00 PM<br>Saturday: 9:00 AM – 1:00 PM<br>Sunday: Closed</p>
+                                        <span class="hours-badge">
+                                            <i class="fa-solid fa-circle" style="font-size: 0.5rem; color: #16a34a;"></i> Operations Active
+                                        </span>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="contact-item">
-                                <h4>📞 Phone</h4>
-                                <p>+233 55 399 4848</p>
-                            </div>
-                            <div class="contact-item">
-                                <h4>✉️ Email</h4>
-                                <p>muhammadkamaldeen92@gmail.com</p>
-                            </div>
-                            <div class="contact-item">
-                                <h4>🕐 Business Hours</h4>
-                                <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM<br>Sunday: Closed
-                                </p>
-                            </div>
-                            <div class="contact-item">
-                                <h4>🌐 Connect With Us</h4>
-                                <p>
-                                    <a href="#" style="color: var(--primary);">LinkedIn</a> |
-                                    <a href="#" style="color: var(--primary);">Twitter</a> |
-                                    <a href="#" style="color: var(--primary);">Facebook</a>
-                                </p>
+                        </div>
+
+                        <!-- Social & Digital Card -->
+                        <div class="info-card">
+                            <h3><i class="fa-solid fa-globe"></i> Connect on Professional Networks</h3>
+                            <p style="font-size: 0.9rem; color: var(--slate-600); margin-bottom: 1.25rem;">
+                                Stay up to date with environmental compliance updates, EPA Ghana guidelines, and sustainability case studies.
+                            </p>
+                            <div class="footer-socials">
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" style="background: var(--slate-100); color: var(--slate-700);" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" style="background: var(--slate-100); color: var(--slate-700);" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" style="background: var(--slate-100); color: var(--slate-700);" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
                             </div>
                         </div>
                     </div>
@@ -93,67 +178,116 @@
             </div>
         </section>
 
+        <!-- Trust Badges Section -->
         <section class="section bg-light">
             <div class="container">
-                <div class="section-header">
-                    <h2>Why Choose GreenLeaf?</h2>
+                <div class="section-header reveal">
+                    <span class="section-badge">
+                        <i class="fa-solid fa-check-double"></i> The GreenLeaf Promise
+                    </span>
+                    <h2>Why Partner With GreenLeaf?</h2>
+                    <p>We deliver institutional-grade advisory with local adaptability and personal dedication.</p>
                 </div>
                 <div class="grid grid-3">
-                    <div class="card">
-                        <h3>🎯 Proven Track Record</h3>
-                        <p>Over 50 successful projects and 35+ satisfied clients across various industries.</p>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-file-shield"></i>
+                        </div>
+                        <h3>Guaranteed Confidentiality</h3>
+                        <p>All facility audits, energy readings, and emissions data are protected by strict non-disclosure agreements.</p>
                     </div>
-                    <div class="card">
-                        <h3>💼 Industry Expertise</h3>
-                        <p>Deep knowledge of Ghana's environmental regulations and international standards.</p>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+                        <h3>Rapid Turnaround</h3>
+                        <p>We provide rapid diagnostics within 14 to 28 business days with zero downtime to your production lines.</p>
                     </div>
-                    <div class="card">
-                        <h3>🤝 Personalized Service</h3>
-                        <p>We tailor our solutions to your specific needs, budget, and timeline.</p>
+                    <div class="card reveal">
+                        <div class="card-icon-wrap">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                        <h3>Direct Principal Access</h3>
+                        <p>Every account is supervised directly by our lead environmental engineers and ISO lead auditors.</p>
                     </div>
                 </div>
             </div>
         </section>
-    </div>
+    </main>
+
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div>
-                    <h4>🌿 GreenLeaf Consulting</h4>
-                    <p>Making sustainability accessible and achievable for businesses across Ghana and West Africa.</p>
-                    <p style="margin-top: 1rem;">Building a greener future, one business at a time.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div>
+                            GreenLeaf
+                            <span class="logo-tag">Consulting</span>
+                        </div>
+                    </a>
+                    <p>Empowering businesses across Ghana and West Africa to achieve sustainability compliance, reduce carbon footprint, and drive circular economy solutions.</p>
+                    <div class="footer-socials">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
                 </div>
                 <div>
                     <h4>Quick Links</h4>
-                    <p><a href="index.html">Home</a></p>
-                    <p><a href="about.html">About Us</a></p>
-                    <p><a href="service.html">Services</a></p>
-                    <p><a href="portfolio.html">Portfolio</a></p>
-                    <p><a href="contact.html">Contact</a></p>
+                    <div class="footer-links">
+                        <a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a>
+                        <a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Services</a>
+                        <a href="portfolio.html"><i class="fa-solid fa-chevron-right"></i> Portfolio</a>
+                        <a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a>
+                    </div>
                 </div>
                 <div>
                     <h4>Our Services</h4>
-                    <p>Waste Management Audits</p>
-                    <p>Carbon Footprint Assessment</p>
-                    <p>Green Certifications</p>
-                    <p>Energy Efficiency</p>
-                    <p>Sustainability Reporting</p>
+                    <div class="footer-links">
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Waste Management Audits</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Carbon Footprint Assessment</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Green Certifications (ISO 14001)</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> Energy Efficiency Programs</a>
+                        <a href="service.html"><i class="fa-solid fa-chevron-right"></i> ESG & Sustainability Reporting</a>
+                    </div>
                 </div>
                 <div>
-                    <h4>Contact Info</h4>
-                    <p>P.O. Box TL 1234, Tamale</p>
-                    <p>Tamale, Ghana</p>
-                    <p>Phone: +233 55 399 4848</p>
-                    <p>Email: muhammadkamaldeen92@gmail.com</p>
+                    <h4>Contact Information</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>P.O. Box TL 1234, Tamale, Northern Region, Ghana</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+233 55 399 4848</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>muhammadkamaldeen92@gmail.com</span>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved. | Privacy Policy | Terms of Service
-                </p>
+                <p>&copy; 2025 GreenLeaf Consulting Services. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="contact.html">Privacy Policy</a>
+                    <a href="contact.html">Terms of Service</a>
+                    <a href="contact.html">Environmental Policy</a>
+                </div>
             </div>
         </div>
     </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
     <script src="assets/index.js"></script>
 </body>
 
